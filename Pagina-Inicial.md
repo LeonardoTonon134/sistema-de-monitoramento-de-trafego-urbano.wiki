@@ -22,4 +22,4 @@ Em Tempo Real: sistemas que monitoram, analisam e controlam  eventos do mundo re
 *Solução Proposta:
 Desenvolver um sistema que utilize satélites e câmeras de monitoramento, sensores de tráfego e análise de dados em tempo real para fornecer informações precisas sobre as condições do tráfego urbano. O sistema incluirá uma interface de usuário intuitiva e mapas interativos para ajudar os motoristas a planejar rotas alternativas e evitar congestionamentos além de programar rota e horário de partida e chegada ao seu destino.
 
-![Texto Alternativo](imagens/imagem_2024-02-26_162717814.png)
+!(imagens/imagem_2024-02-26_162717814.png)
