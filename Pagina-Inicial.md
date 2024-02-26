@@ -15,8 +15,6 @@ Emil: gizerbinato@gmail.com
 A cidade enfrenta problemas de congestionamento e falta de informações precisas sobre o tráfego urbano, levando a atrasos, estresse para os motoristas e impactos negativos na mobilidade urbana.
 
 
-![](https://github.com/LeonardoTonon134/sistema-de-monitoramento-de-trafego-urbano/blob/main/trabalhogithub.png)
-
 *Tipo de Software:
 Em Tempo Real: sistemas que monitoram, analisam e controlam  eventos do mundo real.
 
@@ -26,7 +24,5 @@ Desenvolver um sistema que utilize satélites e câmeras de monitoramento, senso
 
 
 
-
-![](https://github.com/LeonardoTonon134/sistema-de-monitoramento-de-trafego-urbano/blob/main/trabalhogit.png)
-
+![](https://github.com/LeonardoTonon134/sistema-de-monitoramento-de-trafego-urbano/blob/main/trabalhogithub.png)
 
