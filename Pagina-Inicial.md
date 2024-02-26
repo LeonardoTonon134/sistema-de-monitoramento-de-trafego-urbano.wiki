@@ -1,4 +1,4 @@
-Bem Vindo! Ao sistema de monitoramento de trafego urbano wiki!
+![](trabalhogit.png)Bem Vindo! Ao sistema de monitoramento de trafego urbano wiki!
 
 *Participantes:
 Leonardo De Castro em Vindo! Ao sistema de monitoramento de trafego urbano wiki!
