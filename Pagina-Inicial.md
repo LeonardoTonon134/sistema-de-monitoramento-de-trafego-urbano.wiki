@@ -3,12 +3,15 @@ Bem Vindo! A wiki de sistema de monitoramento de trafego urbano!
 
 *Participantes:
 Leonardo De Castro Tonon RA:10426930
+
 Emil: leonardoctonon@gmail.com
 
 Giovane Zerbinato De Jesus RA:10417013
+
 Emil: gizerbinato@gmail.com
 
 Guilherme Machado Fabri RA:10401221
+
 Emil: guiifabri@gmail.com
 
 *Situação Problema:
